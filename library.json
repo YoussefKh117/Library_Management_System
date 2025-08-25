@@ -1,0 +1,29 @@
+[
+    {
+        "title": "OOP Concept",
+        "author": "Joe",
+        "genre": "11",
+        "publication_year": 2022,
+        "rating": "4",
+        "review": "Gamed",
+        "added_date": "2025-08-25 17:58"
+    },
+    {
+        "title": "Modren C++",
+        "author": "Youssef",
+        "genre": "Programming",
+        "publication_year": 2020,
+        "rating": "5",
+        "review": "Very Helpful",
+        "added_date": "2025-08-25 18:58"
+    },
+    {
+        "title": "Chess Opening",
+        "author": "Magnus",
+        "genre": "Chess",
+        "publication_year": 2019,
+        "rating": "4",
+        "review": "Very good",
+        "added_date": "2025-08-25 20:23"
+    }
+]
